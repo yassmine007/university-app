@@ -1,5 +1,5 @@
 import { useState } from "react";
-
+import "./StudentForm.css";
 function StudentForm(props){
     const [nom, setNom] = useState("");
     const [Prenom, setPrenom] = useState("");
@@ -20,7 +20,7 @@ function StudentForm(props){
         telephone: telephone,
         ville:ville,
         filiere: filiere,
-        Année:annee,
+        annee:annee,
         image: image ? URL.createObjectURL(image) : "",
     };
     props.onAjouter(nouvelEtudiant);
@@ -28,7 +28,7 @@ function StudentForm(props){
 
 
 
-    return( <form className="Student-Form" onSubmit={handleSubmit}>
+    return( <form className="StudentForm" onSubmit={handleSubmit}>
         <h3>Add student</h3>
         <div className="f">
             <label htmlFor="nom">Nom</label>
@@ -48,7 +48,7 @@ function StudentForm(props){
         </div>
         <div className="f">
             <label htmlFor="ville">Ville</label>
-            <input type="text" value={ville} onChange={(e) => setVille(e.target.value)} />
+            <input id="ville" type="text" value={ville} onChange={(e) => setVille(e.target.value)} />
         </div>
         <div className="f">
             <label htmlFor="filiere">Filiere</label>
@@ -61,7 +61,7 @@ function StudentForm(props){
         </div>
         <div className="f">
             <label htmlFor="Annee">Année</label>
-            <input id="annee" type="text" value={annee} onChange={(e) => setannee(e.target.value)}/>
+            <input id="annee" type="text" value={annee} onChange={(e) => setAnnee(e.target.value)}/>
         </div>
         <div>
             <label htmlFor="image">Image: </label>

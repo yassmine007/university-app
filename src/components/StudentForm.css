@@ -1,0 +1,60 @@
+
+.StudentForm {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.StudentForm h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.StudentForm .f {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.StudentForm label {
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #444;
+}
+
+.StudentForm input,
+.StudentForm select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.StudentForm input:focus,
+.StudentForm select:focus {
+    outline: none;
+    border-color: #4a90e2;
+}
+
+.StudentForm button {
+    width: 100%;
+    padding: 12px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.StudentForm button:hover {
+    background-color: #1d4ed8;
+}

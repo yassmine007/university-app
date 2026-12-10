@@ -1,0 +1,26 @@
+
+.etudiants {
+    padding: 30px;
+}
+
+.etudiants h1 {
+    margin-bottom: 20px;
+}
+
+.etudiants input {
+    padding: 10px;
+    margin-right: 10px;
+    margin-bottom: 20px;
+}
+
+.etudiants button {
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+.liste-etudiants {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 25px;
+}
